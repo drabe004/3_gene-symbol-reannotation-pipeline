@@ -1,0 +1,6 @@
+input_fasta: /data/project/aligned_proteins/example.faa
+primary_root: /data/reference/orthofinder_dataset
+species_key: /data/project/species_key.csv
+output_dir: /data/project/reannotation/00_original_proteins
+no_match_dir: /data/project/reannotation/00_original_proteins/nomatch
+debug: false

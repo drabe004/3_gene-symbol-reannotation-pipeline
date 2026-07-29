@@ -1,0 +1,9 @@
+name: reannotate
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python>=3.10
+  - pandas>=2.0
+  - pyyaml>=6.0
+  - biopython>=1.81

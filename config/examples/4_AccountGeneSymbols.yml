@@ -1,0 +1,2 @@
+input_dir: /data/project/reannotation/03_gene_symbols
+output_file: /data/project/reannotation/04_gene_symbol_summary.csv

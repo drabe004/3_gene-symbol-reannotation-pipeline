@@ -1,0 +1,6 @@
+input_dir: /data/project/reannotation/01_protein_ids
+key_file: /data/project/species_key.csv
+output_dir: /data/project/reannotation/02_protein_ids_with_annotation_paths
+columns:
+  species: Species Name From Tree No Underscores
+  annotation_path: PathtoNameKey

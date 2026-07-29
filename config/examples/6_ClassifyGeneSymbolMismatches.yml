@@ -1,0 +1,10 @@
+input_file: /data/project/reannotation/05_mismatches.csv
+output_dir: /data/project/reannotation/06_classifications
+thresholds:
+  minimum_match_percent: 10.0
+  minimum_candidate_percent: 20.0
+  minimum_candidate_margin: 10.0
+  ohnolog_percent: 20.0
+  ohnolog_margin: 10.0
+  replacement_percent: 40.0
+  replacement_margin: 20.0

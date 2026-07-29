@@ -1,0 +1,17 @@
+# Private run configurations and local paths
+config/local/
+
+# Logs and scheduler output
+logs/
+*.out
+*.err
+slurm-*.out
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Generated data
+test_data/output/
+.DS_Store
