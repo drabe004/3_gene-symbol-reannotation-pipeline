@@ -1,0 +1,86 @@
+####1_GetOriginalProts_V1.example.yml
+# Input directory containing the aligned protein FASTA files.
+input_dir: /path/to/Unaligned_Fastas
+
+# Root containing the primary_transcripts directory.
+primary_root: /path/to/MASTER_FISH_PROTS
+
+# Species key CSV.
+species_key: /path/to/125_Fish_Genome_Key.csv
+
+# Output directory.
+output_dir: /path/to/ORIGINALSEQS_Unaligned
+
+# Directory for unmatched IDs.
+no_match_dir: /path/to/ORIGINALSEQS_Unaligned/nomatch
+
+# SLURM log directory.
+log_dir: /path/to/logs_getoriginalprots
+
+debug: true
+####2_ExtractProteinIDs.example.yml
+
+input_dir: /path/to/ORIGINALSEQS_Unaligned
+
+output_dir: /path/to/ProteinIDs
+
+####3_PathToNameKey.example.yml
+
+protein_dir: /path/to/ProteinIDs
+
+species_key: /path/to/125_Fish_Genome_Key.csv
+
+output_dir: /path/to/ProteinIDs_WithKeys
+
+####4_GetGeneSymbols.example.yml
+
+input_dir: /path/to/ProteinIDs_WithKeys
+
+output_dir: /path/to/WithGeneSymbols
+
+slurm_log_dir: /path/to/logs
+
+####5_AccountGeneSymbols.example.yml
+
+input_dir: /path/to/WithGeneSymbols
+
+output_file: GeneSymbolSummary.csv
+####6_sortMisannotations2.example.yml
+
+input_csv: GeneSymbolSummary.csv
+
+matches_csv: GeneSymbolSummary_matches.csv
+
+mismatches_csv: GeneSymbolSummary_mismatches.csv
+
+####7_ClassifyGeneSymbolMismatches3.example.yml
+
+input_csv: GeneSymbolSummary_mismatches.csv
+
+output_dir: GeneSymbolClassifications
+
+####8_SearchDB.example.yml
+
+input_csv: Database_lookup_input.csv
+
+output_dir: NCBI_Gene_Lookups
+
+email: your_email@example.com
+
+api_key: YOUR_NCBI_API_KEY
+
+#####9_Summarize_NCBILookups.example.yml
+
+input_csv: Database_lookup_input.csv
+
+results_csv: NCBI_Gene_Lookups/NCBI_identifier_results.csv
+
+output_csv: NCBI_Gene_Lookups/NCBI_collapsed_summary.csv
+
+#####10_ReannotateResults.example.yml
+
+reannotation_file: GeneSymbolClassifications/Reannotation_input.csv
+
+selection_results_dir: /path/to/SelectionResults
+
+output_dir: /path/to/Reannotated_results

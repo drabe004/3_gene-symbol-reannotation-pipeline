@@ -1,3 +1,0 @@
-input_file: /data/project/reannotation/06_classifications/Database_lookup_input.csv
-results_file: /data/project/reannotation/07_ncbi_lookups/NCBI_identifier_results.csv
-output_file: /data/project/reannotation/07_ncbi_lookups/NCBI_collapsed_summary.csv

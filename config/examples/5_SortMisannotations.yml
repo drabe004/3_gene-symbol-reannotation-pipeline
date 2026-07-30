@@ -1,3 +1,0 @@
-input_file: /data/project/reannotation/04_gene_symbol_summary.csv
-matches_output: /data/project/reannotation/05_matches.csv
-mismatches_output: /data/project/reannotation/05_mismatches.csv
